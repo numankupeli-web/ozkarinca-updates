@@ -1,10 +1,10 @@
 {
   "manifest": {
-    "version": "3.2.2",
-    "published_at": "2026-12-28T11:10:50.880505+00:00",
-    "package_url": "https://raw.githubusercontent.com/numankupeli-web/ozkarinca-updates/main/ozk-3.2.2.zip",
-    "sha256": "82c33f853c173be8300d3b8703ee94ad19b0a8a437d17a62476ee97c4b90433e",
-    "size": 85419
+    "version": "3.2.3",
+    "published_at": "2026-12-28T11:20:21.299790+00:00",
+    "package_url": "https://raw.githubusercontent.com/numankupeli-web/ozkarinca-updates/main/ozk-3.2.3.zip",
+    "sha256": "5bd84cf6d3a2e00931f9fac619025e3c83c9f09c36bf37d4c55e86d35c5bcdfa",
+    "size": 85803
   },
-  "signature": "QPyR3zX2A8QJuCW6Lcaco0Y5hqmnYOh1AsnQjX7oV9byyuWbCCC9gpyvseG1pkChuOFqbppvSe9u0Ra+a2c9Cg=="
+  "signature": "DoI95XagLPiLSWrkL6jwaKOz0XktlDaiBdCyrAw2iJtTCBPHvsmhFRQUshFTN2I+p+bs0jFWuZZPLTnBYeQnBQ=="
 }
