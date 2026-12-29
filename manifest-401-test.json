@@ -1,0 +1,10 @@
+{
+  "manifest": {
+    "version": "4.0.1",
+    "published_at": "2026-12-29T20:43:36.538098+00:00",
+    "package_url": "https://raw.githubusercontent.com/numankupeli-web/ozkarinca-updates/main/ozk-4.0.1.zip",
+    "sha256": "4d5aceebcfc29f6880de5c9c8a116f4f6aad6d79bd58cf472c077a0b11ee0d47",
+    "size": 896484
+  },
+  "signature": "EM8xUavzNkuhhumGelFVwfSxFDGxHzptixnpdgy0ZnVB6IfBavWgCpwcB+j+fz5uRKkE2kyCLGuAjLaYinJWAA=="
+}
